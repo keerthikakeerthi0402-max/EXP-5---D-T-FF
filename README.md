@@ -68,7 +68,7 @@ In DVE:
 ●	Confirm that both Qd and Qt go to 0 immediately whenever rst = 1, independent of clk.
 
 The waveform should agree with the truth table.
-
+```
 ## Expected Result
 
 The D Flip-Flop and T Flip-Flop were realized using Verilog HDL:
